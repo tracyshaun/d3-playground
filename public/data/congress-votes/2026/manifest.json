@@ -1,0 +1,17 @@
+{
+  "year": 2026,
+  "congress": 119,
+  "session": 2,
+  "generatedAt": null,
+  "status": "Run npm run download:congress-votes to populate raw XML files from the official House and Senate sources.",
+  "sources": {
+    "house": {
+      "indexUrl": "https://clerk.house.gov/evs/2026/index.asp",
+      "rollUrlTemplate": "https://clerk.house.gov/evs/2026/roll{roll:03d}.xml"
+    },
+    "senate": {
+      "indexUrl": "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm",
+      "rollUrlTemplate": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_{roll:05d}.xml"
+    }
+  }
+}
